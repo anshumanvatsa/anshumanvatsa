@@ -24,7 +24,7 @@ anshuman = {
     "role"       : "ML Intern @ Deuglo | 4th Year CS @ VIT Chennai '27",
     "focus"      : ["Machine Learning", "Full-Stack Dev", "DevOps & Cloud"],
     "top_metrics": "LightGBM → F1=0.87, AUC=0.94 on 800K+ real social posts",
-    "live_apps"  : "10+ production deployments on Vercel, Render & AWS EC2",
+    "live_apps"  : "15+ production deployments on Vercel, Netlify, Render, Cloud Run & AWS EC2",
     "interests"  : ["LLMs", "MLOps", "Computer Vision", "Real-time Systems"],
     "reach_me"   : "anshumanvatsamishra@gmail.com"
 }
