@@ -73,7 +73,7 @@ anshuman = {
 
 `TypeScript` `Python` `Docker` `AWS EC2` `WebSockets` `JWT`
 
-[![Live](https://img.shields.io/badge/🌐_Live-cloudpilot.sslip.io-22c55e?style=for-the-badge)](http://cloudpilot.13.60.57.168.sslip.io)
+[![Live](https://img.shields.io/badge/🌐_Live-cloudpilot.sslip.io-22c55e?style=for-the-badge)](http://cloudpilot.54.79.165.130.sslip.io)
 [![GitHub](https://img.shields.io/badge/GitHub-Repo-181717?style=for-the-badge&logo=github)](https://github.com/anshumanvatsa/cloudpilot-devops-platform)
 
 </td>
@@ -97,19 +97,19 @@ anshuman = {
 
 `FastAPI` `WebSockets` `React` `TypeScript` `IoT`
 
-[![Live](https://img.shields.io/badge/🌐_Live-AWS_EC2-22c55e?style=for-the-badge)](http://13.60.57.168:4009)
+[![Live](https://img.shields.io/badge/🌐_Live-AWS_EC2-22c55e?style=for-the-badge)](http://54.79.165.130:4001)
 [![GitHub](https://img.shields.io/badge/GitHub-Repo-181717?style=for-the-badge&logo=github)](https://github.com/anshumanvatsa/construction-digital-twin)
 
 </td>
 <td width="50%" valign="top">
 
-### 🌊 [VARUNA — Ocean Hazard Monitor](https://github.com/anshumanvatsa/Varuna)
+### 🌊 [VARUNA — Ocean Hazard Monitor](https://github.com/Krishna-Kilrofkansa/VARUNA)
 **Live ocean hazard reporting platform** with interactive Leaflet.js maps. Real-time Supabase subscriptions, Zod schema validation, role-based admin panel, and anonymous hazard reporting.
 
 `Next.js 14` `Supabase` `Leaflet.js` `Zod` `TypeScript`
 
 [![Live](https://img.shields.io/badge/🌐_Live-varuna001.vercel.app-22c55e?style=for-the-badge)](https://varuna001.vercel.app)
-[![GitHub](https://img.shields.io/badge/GitHub-Repo-181717?style=for-the-badge&logo=github)](https://github.com/anshumanvatsa/Varuna)
+[![GitHub](https://img.shields.io/badge/GitHub-Repo-181717?style=for-the-badge&logo=github)](https://github.com/Krishna-Kilrofkansa/VARUNA)
 
 </td>
 </tr>
