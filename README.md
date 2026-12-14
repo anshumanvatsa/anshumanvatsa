@@ -4,7 +4,7 @@
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=800&color=F5A623&center=true&vCenter=true&random=false&width=650&lines=ML+Engineer+%7C+Full-Stack+%7C+DevOps;F1%3D0.87+%E2%80%A2+AUC%3D0.94+%E2%80%A2+800K%2B+Training+Rows;10%2B+Live+Production+Deployments;ML+Intern+%40+Deuglo+%7C+VIT+Chennai+%2727;Building+AI+Systems+End-to-End" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=800&color=F5A623&center=true&vCenter=true&random=false&width=650&lines=ML+Engineer+%7C+Full-Stack+%7C+DevOps;PreViral%3A+calibrated+F1+0.78+on+183K+posts;GradeGuard%3A+F1+91.75%25+%E2%80%A2+AUC+97.28%25;15%2B+Live+Deployments;ML+Intern+%40+Deuglo+%7C+VIT+Chennai+%2727;Building+AI+Systems+End-to-End" alt="Typing SVG" />
 
 <br/><br/>
 
@@ -23,7 +23,11 @@
 anshuman = {
     "role"       : "ML Intern @ Deuglo | 4th Year CS @ VIT Chennai '27",
     "focus"      : ["Machine Learning", "Full-Stack Dev", "DevOps & Cloud"],
-    "top_metrics": "LightGBM → F1=0.87, AUC=0.94 on 800K+ real social posts",
+    "top_results": [
+        "PreViral: LightGBM + isotonic calibration, F1 0.78 / AUC 0.86 on 183K posts, 6 platforms",
+        "GradeGuard AI: Bi-LSTM + attention, F1 91.75% / AUC 97.28% on held-out grade changes",
+        "Found and fixed data leakage in my own model (F1 0.87 → honest 0.63)",
+    ],
     "live_apps"  : "15+ production deployments on Vercel, Netlify, Render, Cloud Run & AWS EC2",
     "interests"  : ["LLMs", "MLOps", "Computer Vision", "Real-time Systems"],
     "reach_me"   : "anshumanvatsamishra@gmail.com"
@@ -40,28 +44,28 @@ anshuman = {
 <tr>
 <td width="50%" valign="top">
 
-### 📊 [Multi-Platform Social Media Predictor](https://github.com/anshumanvatsa/multi-platform-engagement-predictor)
-**Production ML system** classifying HIGH/LOW engagement across 5 platforms (Facebook, TikTok, Twitter, YouTube). LightGBM trained on 800K+ real posts with full SHAP explainability.
+### 📊 [PreViral — Social Media Performance Predictor](https://github.com/anshumanvatsa/PreViral-AI-Social-Media-Predictor)
+**Predicts how a post will perform before it is published**, across 6 platforms. LightGBM with isotonic calibration on 46 engineered features, DiCE counterfactuals for "what to change", and a Gemini rewrite that is re-scored by the model. Built for the Build with Gemini XPRIZE.
 
-`LightGBM` `SHAP` `FastAPI` `Python` `Pandas`
+`LightGBM` `FastAPI` `DiCE-ML` `Gemini` `Cloud Run`
 
-**F1 = 0.87 · AUC = 0.94 · 800K rows · 5-fold CV**
+**F1 = 0.78 ± 0.002 · AUC = 0.86 · 183K posts · 5 seeds · <12 ms inference**
 
-[![Live Demo](https://img.shields.io/badge/🌐_Live_Demo-engageiq.onrender.com-22c55e?style=for-the-badge)](https://engageiq-sk54.onrender.com/)
-[![GitHub](https://img.shields.io/badge/GitHub-Repo-181717?style=for-the-badge&logo=github)](https://github.com/anshumanvatsa/multi-platform-engagement-predictor)
+[![Live Demo](https://img.shields.io/badge/🌐_Live_Demo-Cloud_Run-22c55e?style=for-the-badge)](https://previral-in-268278227902.asia-south1.run.app)
+[![GitHub](https://img.shields.io/badge/GitHub-Repo-181717?style=for-the-badge&logo=github)](https://github.com/anshumanvatsa/PreViral-AI-Social-Media-Predictor)
 
 </td>
 <td width="50%" valign="top">
 
-### 🛣️ [PavePro Vision](https://github.com/anshumanvatsa/Road-Pavement-Damage-Prediction)
-**AI road maintenance platform** — YOLOv8 trained on RDD2022 dataset achieving mAP@50=55%. Hybrid XGBoost regressor fuses vision, weather & traffic features for pavement degradation forecasting.
+### 🏭 [GradeGuard AI](https://github.com/anshumanvatsa/gradeguard-ai)
+**Predicts paper-mill off-spec events 3–5 minutes early** during grade changes. Bi-LSTM with attention on live telemetry, XGBoost + SHAP to explain the cause, Granger causality and a counterfactual simulator for operators. Honeywell QCS hackathon problem.
 
-`YOLOv8` `XGBoost` `FastAPI` `React` `Python`
+`PyTorch` `Bi-LSTM` `XGBoost` `SHAP` `FastAPI` `React`
 
-**mAP@50 = 55% · Precision = 0.608 · RDD2022 Dataset**
+**F1 = 91.75% · ROC-AUC = 97.28% · 500 grade-change events · held-out test**
 
-[![Live Demo](https://img.shields.io/badge/🌐_Live_Demo-predictive--pavement.vercel.app-22c55e?style=for-the-badge)](https://predictive-pavement.vercel.app)
-[![GitHub](https://img.shields.io/badge/GitHub-Repo-181717?style=for-the-badge&logo=github)](https://github.com/anshumanvatsa/Road-Pavement-Damage-Prediction)
+[![Live Demo](https://img.shields.io/badge/🌐_Live_Demo-gradeguard--ai.vercel.app-22c55e?style=for-the-badge)](https://gradeguard-ai.vercel.app)
+[![GitHub](https://img.shields.io/badge/GitHub-Repo-181717?style=for-the-badge&logo=github)](https://github.com/anshumanvatsa/gradeguard-ai)
 
 </td>
 </tr>
@@ -92,13 +96,15 @@ anshuman = {
 <tr>
 <td width="50%" valign="top">
 
-### 🏗️ [Construction Digital Twin](https://github.com/anshumanvatsa/construction-digital-twin)
-**Real-time IoT site monitoring** — FastAPI WebSocket streams deliver live sensor events to a React dashboard. Worker movement simulation, safety zone monitoring, and dynamic risk analytics across the site map.
+### 🛣️ [PavePro Vision](https://github.com/anshumanvatsa/Road-Pavement-Damage-Prediction)
+**AI road maintenance platform** — YOLOv8 trained on RDD2022 dataset achieving mAP@50=55%. Hybrid XGBoost regressor fuses vision, weather & traffic features for pavement degradation forecasting.
 
-`FastAPI` `WebSockets` `React` `TypeScript` `IoT`
+`YOLOv8` `XGBoost` `FastAPI` `React` `Python`
 
-[![Live](https://img.shields.io/badge/🌐_Live-AWS_EC2-22c55e?style=for-the-badge)](http://54.79.165.130:4001)
-[![GitHub](https://img.shields.io/badge/GitHub-Repo-181717?style=for-the-badge&logo=github)](https://github.com/anshumanvatsa/construction-digital-twin)
+**mAP@50 = 55% · Precision = 0.608 · RDD2022 Dataset**
+
+[![Live Demo](https://img.shields.io/badge/🌐_Live_Demo-predictive--pavement.vercel.app-22c55e?style=for-the-badge)](https://predictive-pavement.vercel.app)
+[![GitHub](https://img.shields.io/badge/GitHub-Repo-181717?style=for-the-badge&logo=github)](https://github.com/anshumanvatsa/Road-Pavement-Damage-Prediction)
 
 </td>
 <td width="50%" valign="top">
@@ -151,16 +157,16 @@ anshuman = {
 <br/>
 
 <a href="https://anshumanvatsa-portfolio.vercel.app">
-  <img src="https://img.shields.io/badge/Live_Deployments-10%2B-22c55e?style=for-the-badge&logo=vercel&logoColor=white" />
+  <img src="https://img.shields.io/badge/Live_Deployments-15%2B-22c55e?style=for-the-badge&logo=vercel&logoColor=white" />
 </a>
 <a href="https://github.com/anshumanvatsa">
-  <img src="https://img.shields.io/badge/Total_Projects-15%2B-3b82f6?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/Projects-20%2B-3b82f6?style=for-the-badge&logo=github&logoColor=white" />
 </a>
-<a href="https://github.com/anshumanvatsa/multi-platform-engagement-predictor">
-  <img src="https://img.shields.io/badge/Data_Points_Processed-800K%2B-f5a623?style=for-the-badge&logo=databricks&logoColor=white" />
+<a href="https://github.com/anshumanvatsa/PreViral-AI-Social-Media-Predictor">
+  <img src="https://img.shields.io/badge/PreViral_F1_(calibrated)-0.78-f5a623?style=for-the-badge&logo=python&logoColor=white" />
 </a>
-<a href="#">
-  <img src="https://img.shields.io/badge/Peak_Model_Accuracy_(AUC)-0.94-ec4899?style=for-the-badge&logo=pytorch&logoColor=white" />
+<a href="https://github.com/anshumanvatsa/gradeguard-ai">
+  <img src="https://img.shields.io/badge/GradeGuard_F1-91.75%25-ec4899?style=for-the-badge&logo=pytorch&logoColor=white" />
 </a>
 
 <br/><br/>
