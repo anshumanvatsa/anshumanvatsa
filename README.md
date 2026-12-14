@@ -69,7 +69,7 @@ anshuman = {
 <td width="50%" valign="top">
 
 ### ☁️ [CloudPilot DevOps](https://github.com/anshumanvatsa/cloudpilot-devops-platform)
-**Production DevOps dashboard** replicating Vercel/Render workflows. Real-time CPU/memory/network metrics via WebSockets, JWT auth, CSRF protection, one-command Docker deployment on AWS EC2.
+**Production DevOps dashboard** replicating Vercel/Render workflows. Live container CPU/memory metrics (docker stats) via WebSockets, JWT auth, CSRF protection, one-command Docker deployment on AWS EC2.
 
 `TypeScript` `Python` `Docker` `AWS EC2` `WebSockets` `JWT`
 
@@ -104,9 +104,9 @@ anshuman = {
 <td width="50%" valign="top">
 
 ### 🌊 [VARUNA — Ocean Hazard Monitor](https://github.com/Krishna-Kilrofkansa/VARUNA)
-**Live ocean hazard reporting platform** with interactive Leaflet.js maps. Real-time Supabase subscriptions, Zod schema validation, role-based admin panel, and anonymous hazard reporting.
+**Live ocean hazard reporting platform** with interactive Leaflet.js maps. MongoDB-backed hazard store, Zod schema validation, role-based admin panel, and anonymous hazard reporting.
 
-`Next.js 14` `Supabase` `Leaflet.js` `Zod` `TypeScript`
+`Next.js 14` `MongoDB` `Leaflet.js` `Zod` `TypeScript`
 
 [![Live](https://img.shields.io/badge/🌐_Live-varuna001.vercel.app-22c55e?style=for-the-badge)](https://varuna001.vercel.app)
 [![GitHub](https://img.shields.io/badge/GitHub-Repo-181717?style=for-the-badge&logo=github)](https://github.com/Krishna-Kilrofkansa/VARUNA)
