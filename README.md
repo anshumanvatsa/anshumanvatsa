@@ -4,7 +4,7 @@
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=800&color=F5A623&center=true&vCenter=true&random=false&width=650&lines=ML+Engineer+%7C+Full-Stack+%7C+DevOps;PreViral%3A+calibrated+F1+0.78+on+183K+posts;GradeGuard%3A+F1+91.75%25+%E2%80%A2+AUC+97.28%25;15%2B+Live+Deployments;ML+Intern+%40+Deuglo+%7C+VIT+Chennai+%2727;Building+AI+Systems+End-to-End" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=800&color=F5A623&center=true&vCenter=true&random=false&width=650&lines=ML+Engineer+%7C+Full-Stack+%7C+DevOps;PreViral%3A+calibrated+F1+0.78+on+183K+posts;GradeGuard%3A+validation+F1+91.75%25+%E2%80%A2+AUC+97.28%25;15%2B+Live+Deployments;ML+Intern+%40+Deuglo+%7C+VIT+Chennai+%2727;Building+AI+Systems+End-to-End" alt="Typing SVG" />
 
 <br/><br/>
 
@@ -25,7 +25,7 @@ anshuman = {
     "focus"      : ["Machine Learning", "Full-Stack Dev", "DevOps & Cloud"],
     "top_results": [
         "PreViral: LightGBM + isotonic calibration, F1 0.78 / AUC 0.86 on 183K posts, 6 platforms",
-        "GradeGuard AI: Bi-LSTM + attention, F1 91.75% / AUC 97.28% on held-out grade changes",
+        "GradeGuard AI: Bi-LSTM + attention, validation F1 91.75% / AUC 97.28% on simulated grade changes",
         "Found and fixed data leakage in my own model (F1 0.87 → honest 0.63)",
     ],
     "live_apps"  : "15+ production deployments on Vercel, Netlify, Render, Cloud Run & AWS EC2",
@@ -58,11 +58,11 @@ anshuman = {
 <td width="50%" valign="top">
 
 ### 🏭 [GradeGuard AI](https://github.com/anshumanvatsa/gradeguard-ai)
-**Predicts paper-mill off-spec events 3–5 minutes early** during grade changes. Bi-LSTM with attention on live telemetry, XGBoost + SHAP to explain the cause, Granger causality and a counterfactual simulator for operators. Honeywell QCS hackathon problem.
+**Predicts paper-mill off-spec events 3–5 minutes early** during grade changes. Bi-LSTM with attention on simulated mill telemetry, XGBoost + SHAP to explain the cause, Granger causality and a counterfactual simulator for operators. Honeywell QCS hackathon problem.
 
 `PyTorch` `Bi-LSTM` `XGBoost` `SHAP` `FastAPI` `React`
 
-**F1 = 91.75% · ROC-AUC = 97.28% · 500 grade-change events · held-out test**
+**Validation F1 = 91.75% · ROC-AUC = 97.28% · 500 simulated grade-change events**
 
 [![Live Demo](https://img.shields.io/badge/🌐_Live_Demo-gradeguard--ai.vercel.app-22c55e?style=for-the-badge)](https://gradeguard-ai.vercel.app)
 [![GitHub](https://img.shields.io/badge/GitHub-Repo-181717?style=for-the-badge&logo=github)](https://github.com/anshumanvatsa/gradeguard-ai)
@@ -166,7 +166,7 @@ anshuman = {
   <img src="https://img.shields.io/badge/PreViral_F1_(calibrated)-0.78-f5a623?style=for-the-badge&logo=python&logoColor=white" />
 </a>
 <a href="https://github.com/anshumanvatsa/gradeguard-ai">
-  <img src="https://img.shields.io/badge/GradeGuard_F1-91.75%25-ec4899?style=for-the-badge&logo=pytorch&logoColor=white" />
+  <img src="https://img.shields.io/badge/GradeGuard_validation_F1-91.75%25-ec4899?style=for-the-badge&logo=pytorch&logoColor=white" />
 </a>
 
 <br/><br/>
