@@ -26,7 +26,7 @@ anshuman = {
     "top_results": [
         "PreViral: LightGBM + isotonic calibration, F1 0.78 / AUC 0.86 on 183K posts, 6 platforms",
         "GradeGuard AI: Bi-LSTM + attention, validation F1 91.75% / AUC 97.28% on simulated grade changes",
-        "Found and fixed data leakage in my own model (F1 0.87 → honest 0.63)",
+        "Found data leakage behind an early F1 of 0.87, rebuilt without it, and reached 0.78",
     ],
     "live_apps"  : "15+ production deployments on Vercel, Netlify, Render, Cloud Run & AWS EC2",
     "interests"  : ["LLMs", "MLOps", "Computer Vision", "Real-time Systems"],
@@ -45,9 +45,9 @@ anshuman = {
 <td width="50%" valign="top">
 
 ### 📊 [PreViral — Social Media Performance Predictor](https://github.com/anshumanvatsa/PreViral-AI-Social-Media-Predictor)
-**Predicts how a post will perform before it is published**, across 6 platforms. LightGBM with isotonic calibration on 46 engineered features, DiCE counterfactuals for "what to change", and a Gemini rewrite that is re-scored by the model. Built for the Build with Gemini XPRIZE.
+**Predicts how a post will perform before it is published**, across 6 platforms. LightGBM with isotonic calibration on 46 engineered features, my own counterfactual engine for "what to change", and a Gemini rewrite that is re-scored by the model. Built under Deuglo.
 
-`LightGBM` `FastAPI` `DiCE-ML` `Gemini` `Cloud Run`
+`LightGBM` `FastAPI` `Gemini` `Cloud Run`
 
 **F1 = 0.78 ± 0.002 · AUC = 0.86 · 183K posts · 5 seeds · <12 ms inference**
 
